@@ -1,4 +1,4 @@
-import { Heart, Home, LayoutGrid, ShoppingBag, User } from 'lucide-react'
+import { Heart, Home, LayoutGrid, Package, ShoppingBag, User } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import { useCart } from '../context/CartContext.jsx'
 
@@ -20,9 +20,9 @@ export default function BottomNav() {
             <span className="text-[11px]">Home</span>
           </NavLink>
 
-          <NavLink to="/products" className={itemClass} aria-label="Categories">
-            <LayoutGrid className="h-5 w-5" />
-            <span className="text-[11px]">Categories</span>
+          <NavLink to="/products" className={itemClass} aria-label="Products">
+            <Package className="h-5 w-5" />
+            <span className="text-[11px]">Products</span>
           </NavLink>
 
           <button

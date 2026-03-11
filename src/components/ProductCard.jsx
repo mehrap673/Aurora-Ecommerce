@@ -145,11 +145,11 @@ export default function ProductCard({ product }) {
         )}
 
         {/* CTA buttons — pinned to bottom */}
-        <div className="mt-auto flex items-center gap-2 pt-1">
+        <div className="mt-auto flex items-center gap-2 pt-1 sm:gap-1">
           <button
             type="button"
             onClick={() => addToCart(product, 1)}
-            className="btn-primary flex h-10 sm:h-11 w-full items-center justify-center gap-2 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
+            className="btn-primary flex h-10 sm:h-8 sm:text-xs sm:px-2 w-full items-center justify-center gap-1 rounded-xl text-sm font-medium transition-all active:scale-[0.97]"
           >
             <ShoppingBag className="h-4 w-4 shrink-0" />
             Add
@@ -157,7 +157,7 @@ export default function ProductCard({ product }) {
           <button
             type="button"
             onClick={() => openQuickView(product.id)}
-            className="btn-ghost h-10 sm:h-11 shrink-0 rounded-xl px-3 sm:px-4 text-sm font-medium transition-all active:scale-[0.97]"
+            className="btn-ghost h-10 sm:h-8 shrink-0 text-center rounded-xl px-3 sm:px-3 text-sm sm:text-xs font-small transition-all active:scale-[0.97]"
           >
             Quick view
           </button>
