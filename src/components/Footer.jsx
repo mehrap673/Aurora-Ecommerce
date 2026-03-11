@@ -51,33 +51,6 @@ export default function Footer() {
               </span>
             </div>
 
-            <div className="mt-6 card p-5">
-              <div className="flex items-center gap-2 text-xs tracking-[0.2em] text-white/55">
-                <Mail className="h-4 w-4 text-white/60" />
-                NEWSLETTER
-              </div>
-              <div className="mt-2 text-sm text-white/70">
-                Product drops and design notes. No spam.
-              </div>
-              <form
-                onSubmit={submit}
-                className="mt-4 flex items-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-3 py-2"
-              >
-                <input
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="you@domain.com"
-                  className="flex-1 bg-transparent text-sm outline-none placeholder:text-white/40"
-                  inputMode="email"
-                />
-                <button type="submit" className="btn-primary px-4 py-2">
-                  Join
-                </button>
-              </form>
-              <div className="mt-2 text-xs text-white/50">
-                {done ? <span className="text-white/85">You’re subscribed.</span> : 'Unsubscribe anytime.'}
-              </div>
-            </div>
           </div>
 
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-3">
