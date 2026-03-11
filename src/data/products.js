@@ -53,11 +53,11 @@ export const products = [
       'Aurora X1 blends a near-borderless panel with a precision-milled frame and a camera stack tuned for low-light clarity. Designed for a quiet kind of power.',
     highlights: ['6.7" Infinite OLED', 'Titanium-grade frame', '48MP Night Array', 'All‑day battery'],
     colors: ['Obsidian', 'Frost', 'Nebula'],
-    image: svg('Aurora X1', '#2563eb', '#a855f7'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227256391_gwlzjx.png',
     gallery: [
-      svg('Aurora X1 • Front', '#2563eb', '#a855f7'),
-      svg('Aurora X1 • Detail', '#60a5fa', '#a855f7'),
-      svg('Aurora X1 • Camera', '#2563eb', '#7c3aed'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227256391_gwlzjx.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227256391_gwlzjx.png',
+
     ],
     features: [
       { title: 'Adaptive 120Hz', text: 'Smooth where it matters, efficient where it counts.' },
@@ -79,11 +79,10 @@ export const products = [
       'A refined acoustic chamber meets adaptive cancellation for an airy, high-resolution sound. Tuned for comfort and built for commute-to-calm.',
     highlights: ['Adaptive ANC', 'Hi‑Res drivers', 'Wireless charging', 'Transparency Mode'],
     colors: ['Obsidian', 'Pearl'],
-    image: svg('Aurora Buds Pro', '#3b82f6', '#7c3aed'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227420155_enr160.png',
     gallery: [
-      svg('Buds Pro • Case', '#3b82f6', '#7c3aed'),
-      svg('Buds Pro • Fit', '#60a5fa', '#a855f7'),
-      svg('Buds Pro • Detail', '#2563eb', '#7c3aed'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227420155_enr160.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227420155_enr160.png',
     ],
     features: [
       { title: 'Pressure‑relief vents', text: 'Comfort that stays comfortable.' },
@@ -105,11 +104,11 @@ export const products = [
       'Designed to disappear on your wrist and reappear when you need it. Aurora Watch S delivers wellness insights, workouts, and a crisp always-on display.',
     highlights: ['Sapphire glass', 'Always‑on OLED', 'Sleep insights', 'GPS + LTE'],
     colors: ['Graphite', 'Silver', 'Midnight'],
-    image: svg('Aurora Watch S', '#0ea5e9', '#a855f7'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227520048_wndtrh.png  ',
     gallery: [
-      svg('Watch S • Face', '#0ea5e9', '#a855f7'),
-      svg('Watch S • Edge', '#38bdf8', '#7c3aed'),
-      svg('Watch S • Strap', '#0ea5e9', '#8b5cf6'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227520048_wndtrh.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227715/1773227520048_wndtrh.png',
+    
     ],
     features: [
       { title: 'Vitals dashboard', text: 'Trends across sleep, stress, and recovery.' },
@@ -131,11 +130,10 @@ export const products = [
       'A slim chassis and a vivid panel for creators who travel. Whisper-quiet thermals, a comfortable keyboard, and a battery built for long days.',
     highlights: ['14" P3 display', 'All‑day battery', 'Silent cooling', 'Magnesium alloy'],
     colors: ['Midnight', 'Starlight'],
-    image: svg('AuroraBook Air', '#2563eb', '#22c55e'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773228237/1773227943235_ugfffh.png',
     gallery: [
-      svg('AuroraBook • Open', '#2563eb', '#22c55e'),
-      svg('AuroraBook • Keyboard', '#60a5fa', '#22c55e'),
-      svg('AuroraBook • Side', '#2563eb', '#16a34a'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773228237/1773227943235_ugfffh.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773227716/1773227588910_em8vhm.png',
     ],
     features: [
       { title: 'Color-true panel', text: 'Calibrated for accurate work.' },
@@ -157,11 +155,10 @@ export const products = [
       'A sculpted fabric body and a hidden light ring. Rich bass, clear mids, and a presence that complements any space.',
     highlights: ['360° audio', 'Ambient light ring', 'Multi-room', 'Voice control ready'],
     colors: ['Stone', 'Charcoal'],
-    image: svg('Aurora Home Speaker', '#a855f7', '#3b82f6'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773228197438_nqe9qc.png',
     gallery: [
-      svg('Home Speaker • Front', '#a855f7', '#3b82f6'),
-      svg('Home Speaker • Light', '#c084fc', '#60a5fa'),
-      svg('Home Speaker • Detail', '#9333ea', '#2563eb'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773228197438_nqe9qc.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773228197438_nqe9qc.png',
     ],
     features: [
       { title: 'Dynamic bass', text: 'Punchy lows with controlled bloom.' },
@@ -183,11 +180,10 @@ export const products = [
       'A tiny case with a big personality. Aurora Buds Mini delivers crisp treble, warm mids, and a secure fit for everyday movement.',
     highlights: ['Compact case', 'Balanced tuning', 'Low-latency mode', '12h total battery'],
     colors: ['Pearl', 'Midnight'],
-    image: svg('Aurora Buds Mini', '#22c55e', '#3b82f6'),
+    image: 'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773227860064_ww3sf7.png',
     gallery: [
-      svg('Buds Mini • Case', '#22c55e', '#3b82f6'),
-      svg('Buds Mini • Detail', '#86efac', '#60a5fa'),
-      svg('Buds Mini • Fit', '#16a34a', '#2563eb'),
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773227860064_ww3sf7.png',
+      'https://res.cloudinary.com/dew891lh2/image/upload/v1773228238/1773227860064_ww3sf7.png',
     ],
     features: [
       { title: 'Secure fit', text: 'Designed for movement.' },
